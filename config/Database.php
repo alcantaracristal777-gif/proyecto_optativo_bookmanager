@@ -2,11 +2,11 @@
 
 class Database
 {
-    private $host = "sql104.infinityfree.com";
-    private $port = "3306";
-    private $dbname = "if0_43632499_dblibreria";
-    private $user = "if0_43632499";
-    private $pass = "xHqTxsa7Zd";
+    private $host = "127.0.0.1";
+    private $port = "3305";
+    private $dbname = "dblibreria";
+    private $user = "root";
+    private $pass = "";
 
     public function connect()
     {
